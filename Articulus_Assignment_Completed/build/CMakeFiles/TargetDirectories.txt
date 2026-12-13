@@ -1,0 +1,3 @@
+D:/Articulus_Assignment_Completed/build/CMakeFiles/ArticulusAssignment.dir
+D:/Articulus_Assignment_Completed/build/CMakeFiles/edit_cache.dir
+D:/Articulus_Assignment_Completed/build/CMakeFiles/rebuild_cache.dir

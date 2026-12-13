@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/Articulus_Assignment_Completed/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++11 -o CMakeFiles\\ArticulusAssignment.dir\\main.cpp.obj -c D:\\Articulus_Assignment_Completed\\main.cpp",
+  "file": "D:\\Articulus_Assignment_Completed\\main.cpp",
+  "output": "CMakeFiles\\ArticulusAssignment.dir\\main.cpp.obj"
+}
+]
